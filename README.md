@@ -3,8 +3,8 @@
 Asistente web con IA que responde consultas y agenda turnos. El usuario escribe en un chat, el mensaje viaja a un escenario de **Make**, que usa **Gemini** para interpretarlo, guarda el turno en **Supabase** y crea el evento en **Google Calendar**. El front-end está publicado en **Vercel**.
 
 ## Demo
-- Web pública: _URL de Vercel (completar)_
-- Repositorio: _URL de GitHub (completar)_
+- Web pública: https://chatbot-turnos-sand.vercel.app
+- Repositorio: https://github.com/luccaarmando-eng/chatbot-turnos
 
 ## Arquitectura
 

@@ -1,6 +1,6 @@
 // Chatbot de turnos - front-end estático.
 // Envía la pregunta al webhook de Make y muestra la respuesta.
-const WEBHOOK_URL = "https://hook.us2.make.com/j3uenofit3yp39cyi28dwgps1k91gkje";
+const WEBHOOK_URL = "https://hook.us2.make.com/u33gs37lvkudezvaf3tpysybkyqi9qng";
 
 const chat = document.getElementById("chat");
 const formulario = document.getElementById("chatForm");
